@@ -1,0 +1,35 @@
+# General
+.DS_Store
+node_modules/
+dist/
+build/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# Python
+*.egg-info/
+.coverage
+coverage.xml
+
+# Logs
+logs/
+*.log
+
+# Env
+.env
+.env.*
+
+# Data
+data/
+uploads/
+
+# Docker
+**/.python-version
+**/.ruff_cache
